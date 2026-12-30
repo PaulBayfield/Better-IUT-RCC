@@ -35,5 +35,8 @@
   },
   "dependencies": {
     "apexcharts": "^8.10.1"
+  },
+  "overrides": {
+    "glob": "^14.0.9"
   }
 }
